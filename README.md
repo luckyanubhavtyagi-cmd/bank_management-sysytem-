@@ -6,7 +6,6 @@ This project demonstrates the concepts of Object-Oriented Programming (OOP), fil
 ---
 
 ## Features
-
 * Create Account
 * Deposit Money
 * Withdraw Money
